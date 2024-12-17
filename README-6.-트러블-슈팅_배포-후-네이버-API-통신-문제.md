@@ -98,6 +98,7 @@ module.exports = router;
 
 ## 5. 결론
 백엔드 서버를 구축하고 CloudType에 배포하여 CORS 문제를 해결하고, 클라이언트는 백엔드 서버를 통해 네이버 API와 통신하도록 수정했다.
+- Backend server: https://github.com/jihyezi/studybuddy-server
 <p align="center">
 <img width="80%" src="https://github.com/user-attachments/assets/d6aefe63-8fc8-4504-ad02-6c6e706c1e3d" />
 </p>
