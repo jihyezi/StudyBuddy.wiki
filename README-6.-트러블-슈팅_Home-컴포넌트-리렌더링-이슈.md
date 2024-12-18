@@ -17,7 +17,7 @@
 `React.memo`는 `props`가 변경되지 않는 한 컴포넌트를 리렌더링하지 않도록 도와주며, 이는 성능 최적화에 중요한 역할을 함.
    * **`React.memo` 적용 이유** : `React.memo`는 `props`가 변경되지 않는 한 컴포넌트의 리렌더링을 방지해 렌더링 성능을 개선함.`PopularPost`와 `HotCommunity`는 부모 컴포넌트에서 상태(State)가 변경될 때 불필요하게 리렌더링되었으므로 이를 최적화하기 위해 `React.memo`를 적용함.
 
-```
+```js
 CODE)
 // PopularPost 컴포넌트 최적화
 const PopularPost = React.memo(
